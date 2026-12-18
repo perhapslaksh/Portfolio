@@ -1,4 +1,4 @@
-# Lakshay Arora - Premium Portfolio Website
+# Lakshay Arora - Portfolio Website
 
 A modern, responsive personal portfolio website built with **Next.js 16**, **React 19**, **Tailwind CSS**, and **Framer Motion**. Showcasing skills, experience, projects, and contact information with smooth animations and dark mode support.
 
